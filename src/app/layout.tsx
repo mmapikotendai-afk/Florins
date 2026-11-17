@@ -7,8 +7,8 @@ import { site } from "@/lib/config/site";
 
 export const metadata: Metadata = {
   icons: {
-    icon: "/images/florins-logo.jpeg",
-    apple: "/images/florins-logo.jpeg",
+    icon: "/images/florins-logo.png",
+    apple: "/images/florins-logo.png",
   },
   title: {
     default: `${site.name} — ${site.positioning}`,

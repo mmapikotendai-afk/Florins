@@ -11,7 +11,7 @@ export function SiteFooter() {
           <div>
             <Link className="footer-brand" href="/">
               <Image
-                src="/images/florins-logo.jpeg"
+                src="/images/florins-logo.png"
                 alt=""
                 width={56}
                 height={56}

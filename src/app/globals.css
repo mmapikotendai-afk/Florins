@@ -164,6 +164,18 @@ html {
   height: 44px;
   object-fit: contain;
 }
+.brand .brand-logo-light {
+  display: none;
+}
+.brand .brand-logo-dark {
+  display: block;
+}
+.site-header--overlay .brand .brand-logo-light {
+  display: block;
+}
+.site-header--overlay .brand .brand-logo-dark {
+  display: none;
+}
 .brand span {
   font-family: var(--font-editorial);
   font-size: 1.8rem;

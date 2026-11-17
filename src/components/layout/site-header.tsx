@@ -88,11 +88,20 @@ export function SiteHeader() {
           onNavigate={navigate}
         >
           <Image
-            src="/images/florins-logo.jpeg"
+            src="/images/florins-logo.png"
             alt="FLORINS"
             width={44}
             height={44}
             priority
+            className="brand-logo-dark"
+          />
+          <Image
+            src="/images/florins-logo-white.png"
+            alt="FLORINS"
+            width={44}
+            height={44}
+            priority
+            className="brand-logo-light"
           />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
