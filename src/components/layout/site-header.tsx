@@ -78,7 +78,7 @@ export function SiteHeader() {
   }
   return (
     <header
-      className={`site-header${overHero && !scrolled ? " site-header--overlay" : ""}`}
+      className={`site-header${overHero && !scrolled && !open ? " site-header--overlay" : ""}`}
     >
       <div className="header-inner container-editorial">
         <Link
