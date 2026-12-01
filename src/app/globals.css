@@ -139,6 +139,17 @@ html {
   border-bottom-color: transparent;
   color: var(--paper);
 }
+.site-header--open {
+  background: var(--paper) !important;
+  border-bottom-color: var(--line) !important;
+  color: var(--ink) !important;
+}
+.site-header--open .brand .brand-logo-light {
+  display: none !important;
+}
+.site-header--open .brand .brand-logo-dark {
+  display: block !important;
+}
 .site-content {
   padding-top: var(--header-height);
 }
@@ -245,14 +256,12 @@ html {
 }
 .mobile-menu {
   position: fixed;
-  top: calc(var(--header-height) - 2px);
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 30;
+  inset: 0;
+  z-index: 39;
   transform: translateZ(0);
   background: var(--paper);
-  padding: 26px var(--gutter) 40px;
+  color: var(--ink);
+  padding: calc(var(--header-height) + 16px) var(--gutter) 40px;
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
@@ -265,6 +274,7 @@ html {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  color: var(--ink);
   font-family: var(--font-editorial);
   font-size: clamp(1.75rem, 5vw, 2.5rem);
   min-height: 58px;
