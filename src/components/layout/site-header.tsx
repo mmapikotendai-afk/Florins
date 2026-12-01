@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { isCurrentPage, mainNavigation } from "@/lib/config/navigation";
@@ -123,18 +124,21 @@ export function SiteHeader() {
           {open ? "Close" : "Menu"}
         </button>
       </div>
-      {open && (
-        <div id="mobile-menu" ref={panel} className="mobile-menu">
-          <nav aria-label="Mobile navigation">
-            {mainNavigation.map(navigationLink)}
-          </nav>
-          <p>
-            Milton Park, Harare
-            <br />
-            Studio visits by appointment.
-          </p>
-        </div>
-      )}
+      {open &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div id="mobile-menu" ref={panel} className="mobile-menu">
+            <nav aria-label="Mobile navigation">
+              {mainNavigation.map(navigationLink)}
+            </nav>
+            <p>
+              Milton Park, Harare
+              <br />
+              Studio visits by appointment.
+            </p>
+          </div>,
+          document.body,
+        )}
     </header>
   );
 }
